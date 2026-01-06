@@ -10,8 +10,6 @@ isAlive = true
 sum = firstcard + secondcard
 
 function startBtn(){
-
-
     if(sum <= 20){
         message.innerText = "would you like to pick another card"
     }else if(sum === 21 ){
@@ -21,12 +19,9 @@ function startBtn(){
         message.innerText = "You lost"
         isAlive = false
     }
-
 }
 
-
-
-function playBtn(){
+function newCard(){
     let newcard = cards[Math.floor(Math.random() * cards.length)]
     sum = sum + newcard
     sumEl.innerText = sum
@@ -34,8 +29,4 @@ function playBtn(){
     startBtn()
 }
 
-function restart(){
-    if(sum > 21){
 
-    }
-}
